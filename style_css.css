@@ -1,0 +1,60 @@
+
+    html 
+    { 
+        scroll-behavior: smooth; 
+        scroll-padding-top: 85px; 
+        font: 16px/1.6 Inter, ui-sans-serif, system-ui, -apple-system, 
+    }
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #f0f0f0;
+    }
+    header {
+        display: flex;
+        justify-content: space-around;
+        padding: 10px 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        position: sticky; top: 0; z-index: 5;
+        /* background: rgba(16,17,20,.88);  */
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line);
+        
+    }
+    #home {
+        font-weight: bold;
+    }
+
+    #right-side {
+        display: flex;
+        gap: 20px;
+    }
+    body
+    {
+        margin: 0;
+    }
+    main {
+        padding: 20px;
+        display:flex;
+    }
+    #profile-picture-wrapper {
+        flex: 0.8;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    main #profile-picture-wrapper {
+        /* max-width: 100%;
+        height: auto;
+        border-radius: 50%; */
+        padding: 1%;
+    }
+    main section {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+    }
+    /* #brand span { color: var(--accent); } */
